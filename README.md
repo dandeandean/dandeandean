@@ -31,14 +31,6 @@ I specialize in building robust platforms and automating cloud infrastructure. M
 
 ---
 
-### 📊 Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dandeandean&theme=nord" alt="GitHub Streak" />
-</p>
-
----
-
 ### 📫 Connect with me
 
 <p align="left">
